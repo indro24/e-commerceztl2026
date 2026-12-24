@@ -1,6 +1,5 @@
 # E-commerce
 
-build me a landing page of a e-commerce business of mine where various clothes for men will be sold. just frontend! and within 5 minutes with 2/3 credits! hury up[! thank you! no questionm ask! make sensible decisions of your own
 
 This project was built with [Lovable](https://lovable.dev).
 
